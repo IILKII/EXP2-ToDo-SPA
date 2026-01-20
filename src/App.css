@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Segoe UI", Arial, sans-serif;
+
+  /* UNIQUE SIGNATURE BACKGROUND */
+  background:
+    radial-gradient(circle at 20% 20%, #ffecd2 0%, transparent 40%),
+    radial-gradient(circle at 80% 30%, #fcb69f 0%, transparent 45%),
+    radial-gradient(circle at 50% 80%, #a18cd1 0%, transparent 50%),
+    linear-gradient(135deg, #1f1c2c, #928dab);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.96);
+  width: 420px;
+  max-width: 90%;
+  padding: 30px;
+  border-radius: 18px;
+
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.35),
+    0 0 0 2px rgba(255, 255, 255, 0.2);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.input-box {
+  display: flex;
+  gap: 12px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px 16px;
+  font-size: 14px;
+  border: none;
+  border-radius: 8px;
+  background-color: #6c63ff;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #554fd8;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 25px;
+}
+
+li {
+  background: #f4f4f4;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.delete {
+  background: #ff4d4d;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.delete:hover {
+  background: #d93636;
+}
